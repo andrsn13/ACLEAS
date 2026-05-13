@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: #F3F4F6;
+  --color-surface: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-accent: #111827;
+  --color-danger: #ef4444;
+  --color-muted: #6B7280;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-accent font-sans;
+  }
+}
+
+.surface {
+  @apply bg-surface border border-border rounded-xl shadow-sm;
+}
+
+.btn-primary {
+  @apply bg-accent text-white px-4 py-2 rounded font-medium hover:bg-black/90 transition-all disabled:opacity-50 text-sm;
+}
+
+.btn-secondary {
+  @apply border border-border bg-white text-accent px-4 py-2 rounded font-medium hover:bg-gray-50 transition-colors disabled:opacity-50 text-sm;
+}
+
+.btn-danger {
+  @apply bg-danger text-white px-4 py-2 rounded font-medium hover:opacity-90 transition-opacity text-sm;
+}
+
+.input {
+  @apply bg-white border border-border rounded-md px-3 py-2 outline-none focus:border-accent transition-colors text-accent text-sm;
+}
+
+.label-form {
+  @apply block text-[10px] font-bold text-muted uppercase tracking-widest mb-1.5;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #F3F4F6;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 10px;
+}
+
